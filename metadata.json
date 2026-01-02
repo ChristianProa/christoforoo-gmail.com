@@ -1,0 +1,5 @@
+{
+  "name": "Enterprise Networking Exam Prep",
+  "description": "A web application designed for students to study for the 'Enterprise Networking Exam'. It features a comprehensive question bank based on course materials, covering topics like redundancy, routing, security, and optimization, with bilingual support in Spanish and Dutch.",
+  "requestFramePermissions": []
+}
